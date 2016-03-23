@@ -2,38 +2,53 @@ This won't be a very big wiki, but it will explain what needs testing most.
 
 This is also a big list, but if you are able to focus on one of these main points without even going through all the game, it is a big help.
 
-## In-Game Stuff, arranged by approximate usefulness per testers' time spent
-* Freak Control
- * is the scenery ok? Try to break interacting with it
- * are both ways to get the bad guy's attention adequately clued? Is at least one? (TALK TO HIM is no longer good enough)
-* beyond Freak Control
- * the good ending (SKIP 9)
-  * is the puzzle in the final room clearly clued? Did you find more than one way easily enough?
- * the very good ending (SKIP 10)
-  * is the puzzle in the final room clearly clued? Did you find more than one way easily enough?
-* the puzzle to get the very good ending
- * [[spoilers|Very Good Ending Spoilers]]
- * is it clear the chase paper is optional?
- * how annoying is the Insanity Terminal?
- * can you find the room with the New Puzzle?
- * is the New Puzzle okay, with or without the clue item (sorry being vague for spoilers) or simply trial and error?
-  * can you test going the wrong way in the New Puzzle?
-  * does the puzzle physically make sense? Is the (sub-enemy) suitably oppressive? Can I do better?
-* Meal Square
+# In-Game Stuff, arranged by approximate usefulness per testers' time spent
+
+## Freak Control
+
+* (SKIP 8 gets you there quickly)
+* is the scenery ok? Try to break interacting with it
+* are both ways to get the bad guy's attention adequately clued? Is at least one? (TALK TO HIM is no longer good enough)
+
+## beyond Freak Control
+* the good ending (SKIP 9, or SKIP 8 and talk to the bad guy)
+ * is the puzzle in the final room clearly clued? Did you find more than one way easily enough?
+* the very good ending (SKIP 10)
+ * is the puzzle in the final room clearly clued? Did you find more than one way easily enough?
+
+## Meal Square: Accelerated endings
+
+* look through the foods. Abuse the trays. Is the player warned adequately?
+* Eat/chew the gum.
+* Actual endings
  * off-cheese has been tested once, some bugs fixed
  * greater cheese has not been tested at all
  * cutter cookie was tested pre-release
- * look for if the room descriptions make sense
+ * look for if the room descriptions make sense along the way. Be picky.
  * try to break the accelerated ending
-* solve the jerks puzzle on your own several ways
- * observe them for hints to keep getting one right
- * don't solve the Insanity Terminal til the jerks are up, then examine it (I need a way to clue this)
- * try general abuse to break the puzzle
-* solve the Insanity Terminal
- * standard way
- * keep guessing 1 right
 
-##META-COMMANDS
+## the puzzle to get the very good ending
+
+* [[spoilers|Very Good Ending Spoilers]]
+* is it clear the chase paper is optional?
+* how annoying is the Insanity Terminal?
+* can you find the room with the New Puzzle?
+* is the New Puzzle okay, with or without the clue item (sorry being vague for spoilers) or simply trial and error?
+ * can you test going the wrong way in the New Puzzle?
+ * does the puzzle physically make sense? Is the (sub-enemy) suitably oppressive? Can I do better?
+
+## The Jerks Puzzle
+
+* observe them for hints to keep getting one right
+* don't solve the Insanity Terminal til the jerks are up, then examine it (I need a way to clue this)
+* try general abuse to break the puzzle
+
+# Insanity Terminal
+
+* standard way
+* keep guessing 1 right
+
+# META-COMMANDS
 
 * XP
  * is it clued well?
@@ -60,12 +75,33 @@ This is also a big list, but if you are able to focus on one of these main point
  * how well does it work?
  * How are the side areas with the JUMP command?
 
-## Random stuff I -could- test, but it'd be neat
+# Bug fixes
+
+* Try to break off a conversation forcefully and make sure the game behaves sensibly. Main things include walking away or attacking someone or saying yes/no
+* attacking someone in general: does the "fake ending" feel right?
+* Try to get more than 4 ticketies from the Toad. Make sure the game doesn't go silly
+* Make sure you can drop a drink in the bar with 4 ticketies
+
+# Features
+
+* try cussing and saying yes/no when asked if you want profanity
+
+# Random stuff I -could- test, but it'd be neat
+
+## technically automatable, but if it breaks, someone could find it easily
 * INVENTORY after picking up an item
 * THINK/SCORE occasionally
 * Try doing stuff in the middle of a conversation
 * get sent to various "bad ends" (ATTACK other people and things, like Guy Sweet or the Game Shell. The Stool Toad is good to attack too)
 * get more than 4 ticketies, or try to
+
+## walkthrough and trizbort map testing
+* walkthrough
+* invisiclues (note: you can read pc.txt so you don't have to click around)
+* trizbort maps
+ * does the full map make sense?
+ * does the directors cut map look nice?
+ * is the walkthrough flowchart correct?
 
 ## Release vs Beta Testing
 * this should work, but if you can verify Beta bugs didn't slip into the release, it'd be a nice thing.
