@@ -71,6 +71,7 @@ This may not make sense right away, but I wanted to provide a way to skip past d
 
 * VERBS
  * should clue META, which should also be coherent
+ * noticeably different in the good or bad end area
 * XP
  * is it clued well?
  * are the explanations basically right?
