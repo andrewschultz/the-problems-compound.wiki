@@ -2,6 +2,8 @@ This won't be a very big wiki, but it will explain what needs testing most.
 
 This is also a big list, but if you are able to focus on one of these main points without even going through all the game, it is a big help.
 
+**ANYTHING YOU CAN DO HERE IS A BIG HELP, WHETHER IT RELATES TO WHAT IS BELOW OR NOT.** Anything testers find awkward, I'll take on, myself.  It's just, this may give you ideas for stuff to try, or help you avoid certain areas. This is mainly provided as a guideline in case you need suggestions on stuff to beat up.
+
 # In-Game Stuff, arranged by approximate usefulness per testers' time spent
 
 ## Freak Control
@@ -43,13 +45,32 @@ This is also a big list, but if you are able to focus on one of these main point
 * don't solve the Insanity Terminal til the jerks are up, then examine it (I need a way to clue this)
 * try general abuse to break the puzzle
 
+# user friendliness
+
+This may not make sense right away, but I wanted to provide a way to skip past dialogues.
+
+* There's a command to skip past dialogues.
+ * verify it appears if you go through Guy Sweet's dialog
+ * verify it appears if you enter Broke Flat
+ * verify it appears after a skip-verb
+ * verify it is present in VERBS once you "know" it
+ * try it on Guy beforehand and make sure it works
+* the command is abbreviated later.
+ * try the abbreviated command on Guy
+ * try it once you know the long command
+
 # Insanity Terminal
 
-* standard way
-* keep guessing 1 right
+* Make sure that X 1 shows question #1 only. Also, X 9/X 0 reject the player properly.
+* standard way to guess things right
+* see if you can guess by process of elimination (terminal makes different sounds the "wronger" you are) and also verify how to get rid of this clue
+* guess 7 wrong and verify the terminal zaps you right
+ * I calculated possibilities if 7 wasn't what it should be. bdecdaae and ccecfaad are 2 such examples. Hopefully the reject is sensible to you.
 
 # META-COMMANDS
 
+* VERBS
+ * should clue META, which should also be coherent
 * XP
  * is it clued well?
  * are the explanations basically right?
