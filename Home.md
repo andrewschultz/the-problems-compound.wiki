@@ -1,0 +1,58 @@
+This won't be a very big wiki, but it will explain what needs testing most.
+
+This is also a big list, but if you are able to focus on one of these main points without even going through all the game, it is a big help.
+
+## Higher Priority, arranged by approximate usefulness per time spend
+* Freak Control
+ * is the scenery ok? Try to break interacting with it
+ * are both ways to get the bad guy's attention adequately clued?
+* beyond Freak Control
+ * the good ending (SKIP 9)
+ * the very good ending (SKIP 10)
+* the puzzle to get the very good ending
+ * is it clear the chase paper is optional?
+ * how annoying is the Insanity Terminal?
+ * can you find the room with the New Puzzle?
+ * is the New Puzzle okay, with or without the clue item (sorry being vague for spoilers) or simply trial and error?
+  * can you test going the wrong way in the New Puzzle?
+  * does the puzzle physically make sense? Is the (sub-enemy) suitably oppressive? Can I do better?
+* Meal Square
+ * off-cheese has been tested once, some bugs fixed
+ * greater cheese has not been tested at all
+ * cutter cookie was tested pre-release
+ * look for if the room descriptions make sense
+ * try to break the accelerated ending
+# solve the jerks puzzle on your own several ways
+ * observe them for hints to keep getting one right
+ * don't solve the Insanity Terminal til the jerks are up, then examine it (I need a way to clue this)
+ * try general abuse to break the puzzle
+* solve the Insanity Terminal
+ * standard way
+ * keep guessing 1 right
+* player-advance commands
+ * remember to delete pcverbs(.glkdata) in order to clear this
+ * what happens if you use a verb the game hasn't told you? Is it OK?
+ * what happens if you use a verb the game has told you? Is it OK?
+ * general stuff: is the text ok? Do the verbs themselves make sense?
+ * spoilers
+  * duck sitting
+  * knock hard
+  * figure a cut
+  * notice advance
+ * suitable reject for using them past Smart Street?
+ * Are artifacts left over? Is the player's inventory ok/sensible?
+  * "notice advance" probably needs the most checking. Someone random may be wandering around who shouldn't. This is the sort of thing I feel I *should* test but I never got around to it.
+  * "figure a cut" needs the next most
+  * "knock hard" should leave you empty handed
+  * "duck sitting" should leave you with the gesture token
+
+## Random stuff I -could- test, but it'd be neat
+* ANNO
+ * is it clued once the game ends?
+ * how well does it work?
+ * How are the side areas with the JUMP command?
+* INVENTORY after picking up an item
+* THINK/SCORE occasionally
+* Try doing stuff in the middle of a conversation
+* get sent to various "bad ends" (ATTACK other people and things, like Guy Sweet or the Game Shell. The Stool Toad is good to attack too)
+* get more than 4 ticketies, or try to
