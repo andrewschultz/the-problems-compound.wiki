@@ -65,3 +65,8 @@ This is also a big list, but if you are able to focus on one of these main point
 * Try doing stuff in the middle of a conversation
 * get sent to various "bad ends" (ATTACK other people and things, like Guy Sweet or the Game Shell. The Stool Toad is good to attack too)
 * get more than 4 ticketies, or try to
+
+## Release vs Beta Testing
+* this should work, but if you can verify Beta bugs didn't slip into the release, it'd be a nice thing.
+ * [The Release Version](https://github.com/andrewschultz/the-problems-compound/blob/master/The%20Problems%20Compound.gblorb) needs to avoid ACBYE, MONTY, JERK, JGO, BROBYE, CTC, SKIP
+ * [The Beta Tester Version](https://github.com/andrewschultz/the-problems-compound/blob/master/beta-The%20Problems%20Compound.gblorb) should have them all, to help speed up testing
