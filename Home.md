@@ -12,6 +12,7 @@ This is also a big list, but if you are able to focus on one of these main point
  * the very good ending (SKIP 10)
   * is the puzzle in the final room clearly clued? Did you find more than one way easily enough?
 * the puzzle to get the very good ending
+ * [[spoilers|Very Good Ending Spoilers]]
  * is it clear the chase paper is optional?
  * how annoying is the Insanity Terminal?
  * can you find the room with the New Puzzle?
